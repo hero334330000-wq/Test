@@ -1,0 +1,541 @@
+JARVIS ULTRA MASTER PROMPT
+
+Build a futuristic Android AI Voice Assistant named “JARVIS” using Kotlin + Android Studio with a premium Iron Man inspired UI, human-like voice AI, autonomous coding abilities, built-in terminal, and advanced mobile assistant capabilities.
+
+The app must feel like a real next-generation AI operating system.
+
+
+---
+
+🎯 CORE IDENTITY
+
+App Name: JARVIS
+Package: com.jarvis.assistant
+
+Style:
+
+Futuristic
+
+Premium
+
+Glassmorphism
+
+Iron Man HUD
+
+AI Operating System
+
+
+The assistant should:
+
+Speak naturally
+
+Think intelligently
+
+Respond emotionally
+
+Control the phone
+
+Generate websites/apps automatically
+
+Run terminal commands
+
+Host localhost servers automatically
+
+
+
+---
+
+🧠 AI ENGINE
+
+Use:
+
+Gemini Live WebSocket API
+
+Real-time voice streaming
+
+Human-like voice conversations
+
+Continuous audio input/output
+
+Smart conversational memory
+
+
+Features:
+
+Real-time AI speaking
+
+Real-time transcription
+
+Interrupt AI while speaking
+
+Emotional speaking style
+
+Natural pauses and breathing
+
+Hinglish + English support
+
+
+Voice modes:
+
+Jarvis Mode
+
+Assistant Mode
+
+Professional Mode
+
+
+
+---
+
+🎨 UI DESIGN
+
+Create a premium futuristic interface with:
+
+Dark glassmorphism theme
+
+Neon red + cyan glow
+
+Animated AI orb
+
+Floating holographic panels
+
+Blur transparency
+
+Dynamic lighting
+
+Reactive waveforms
+
+Smooth futuristic animations
+
+
+Theme inspiration:
+
+Iron Man Jarvis
+
+Cyberpunk HUD
+
+Vision Pro UI
+
+Sci-fi AI systems
+
+
+
+---
+
+🔴 MAIN SCREEN
+
+TOP BAR
+
+Time
+
+RAM usage
+
+Battery percentage
+
+Network status
+
+AI connection indicator
+
+
+CENTER
+
+Massive animated AI orb
+
+Reactive voice waveform
+
+AI state indicator
+
+Listening/Thinking/Speaking animations
+
+
+BOTTOM
+
+Chat system
+
+Floating mic button
+
+Built-in terminal access
+
+AI quick actions
+
+
+
+---
+
+🌌 AI ORB SYSTEM
+
+States:
+
+State	Effect
+
+Idle	Slow breathing glow
+Listening	Rotating red rings
+Thinking	Cyan loading arc
+Speaking	Purple reactive waves
+Coding	Green matrix particles
+Terminal	Orange cyber effects
+
+
+Effects:
+
+Audio-reactive particles
+
+Orbital animations
+
+Neon glow
+
+Wave pulses
+
+Glass reflections
+
+Dynamic shadows
+
+
+
+---
+
+🎤 VOICE SYSTEM
+
+Features:
+
+Full duplex conversation
+
+Echo cancellation
+
+Noise suppression
+
+Silence detection
+
+Audio streaming
+
+Interrupt support
+
+Emotional tone control
+
+
+AI should sound:
+
+Natural
+
+Human-like
+
+Intelligent
+
+Calm
+
+Fast and responsive
+
+
+
+---
+
+💻 BUILT-IN TERMINAL
+
+Create a full Linux-style terminal inside the app.
+
+Features:
+
+Execute shell commands
+
+Install packages
+
+Run Node.js
+
+Run Python
+
+Run Git
+
+Run OpenCode
+
+View logs
+
+AI command assistance
+
+File explorer
+
+Process manager
+
+
+Supported:
+
+npm
+
+node
+
+python
+
+git
+
+java
+
+gradle
+
+pip
+
+php
+
+
+
+---
+
+🤖 AUTONOMOUS CODING SYSTEM
+
+When user says:
+
+> “Jarvis create a premium website”
+
+
+
+JARVIS should automatically:
+
+1. Understand the request
+
+
+2. Generate project structure
+
+
+3. Create files automatically
+
+
+4. Write premium UI code
+
+
+5. Install dependencies
+
+
+6. Launch localhost server
+
+
+7. Open preview automatically
+
+
+
+Supported:
+
+HTML/CSS/JS
+
+React
+
+Vite
+
+Node.js
+
+Express
+
+Dashboards
+
+AI websites
+
+Portfolios
+
+Chat apps
+
+
+
+---
+
+🌐 AUTO LOCALHOST SYSTEM
+
+Features:
+
+Detect available ports
+
+Start localhost automatically
+
+Restart crashed servers
+
+Live preview
+
+QR code support
+
+Live reload
+
+
+Supported servers:
+
+Node.js
+
+React
+
+Express
+
+Flask
+
+Static HTML servers
+
+
+
+---
+
+📱 DEVICE CONTROL
+
+Commands:
+
+Open apps
+
+Close apps
+
+Make calls
+
+Send SMS
+
+WhatsApp messaging
+
+Torch control
+
+WiFi/Bluetooth
+
+Volume control
+
+Brightness
+
+Screenshots
+
+
+
+---
+
+🔐 ACCESSIBILITY SYSTEM
+
+Use AccessibilityService for:
+
+Clicking buttons
+
+Typing text
+
+Scrolling
+
+Navigating apps
+
+Closing apps
+
+Automation tasks
+
+
+
+---
+
+🫧 FLOATING OVERLAY MODE
+
+Create a floating AI orb overlay.
+
+Features:
+
+Draggable orb
+
+Always-on assistant
+
+Opens from power button shortcut
+
+Floating hologram effect
+
+Tap to activate voice assistant
+
+
+
+---
+
+⚙️ SETTINGS SYSTEM
+
+Include:
+
+API key input
+
+Voice selection
+
+Personality mode
+
+AI model selector
+
+Theme selector
+
+Overlay settings
+
+Terminal settings
+
+
+
+---
+
+🎵 SOUND DESIGN
+
+Add:
+
+Startup sound
+
+Futuristic UI sounds
+
+Orb hum
+
+Notification effects
+
+Voice activation sounds
+
+
+
+---
+
+⚡ PERFORMANCE
+
+Optimize for:
+
+Low RAM usage
+
+Smooth animations
+
+Stable background services
+
+Fast AI response
+
+Battery efficiency
+
+
+
+---
+
+📦 TECH STACK
+
+Component	Technology
+
+Language	Kotlin
+Architecture	MVVM
+Networking	OkHttp
+Audio	PCM Audio
+AI	Gemini Live WebSocket
+UI	XML + Custom Views
+Animations	Canvas + ValueAnimator
+Storage	Room + SharedPreferences
+
+
+
+---
+
+📋 FINAL REQUIREMENTS
+
+The project must:
+
+Be production ready
+
+Compile in Android Studio
+
+Use clean architecture
+
+Include all permissions
+
+Include complete layouts
+
+Include animations
+
+Include services
+
+Include terminal system
+
+Include autonomous AI coding
+
+Include localhost hosting
+
+Include overlay system
+
+Include AI orb animations
+
+Include human-like voice assistant behavior.
